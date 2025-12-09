@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+pymysql
+Kaggle
+python-dotenv
+pyarrow
